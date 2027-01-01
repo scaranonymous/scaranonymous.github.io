@@ -56,3 +56,5 @@ small{font-size:10px;letter-spacing:.11em}
 #studio p{margin:12px 0 20px}.body{padding:22px}.actions{justify-content:space-between}
 section{padding-top:30px}h2{margin-bottom:18px}
 }
+
+@media(max-width:760px){nav{column-gap:clamp(7px,3vw,21px);font-size:clamp(12px,3.4vw,14px)}.lang{padding:4px 6px;font-size:12px}.brand{font-size:14px}}
